@@ -4,11 +4,9 @@
     {
       "name": "rasi",
       "camelcase": "Rasi",
-      "title": "Rasi",
+      "title": "RASI",
       "scope": "source.rasi",
-      "file-types": [
-        "rasi"
-      ],
+      "file-types": ["rasi"],
       "injection-regex": "^rasi$",
       "class-name": "TreeSitterRasi"
     }
@@ -24,16 +22,7 @@
       }
     ],
     "links": {
-      "repository": "https://github.com/Fymyte/tree-sitter-rasi"
+      "repository": "https://github.com/grammar-grove/tree-sitter-rasi"
     }
-  },
-  "bindings": {
-    "c": true,
-    "go": true,
-    "node": true,
-    "python": true,
-    "rust": true,
-    "swift": true,
-    "zig": false
   }
 }
